@@ -18,7 +18,7 @@ Spring Boot back end built during a hackathon. It provides user registration and
 
 Requirements: JDK 17 and a MariaDB server.
 
-Set your own database connection in `src/main/resources/application.properties` (`spring.datasource.url`, `spring.datasource.username`, `spring.datasource.password`). The app runs on port 5050 and Hibernate creates or updates the tables on startup.
+Set the database URL in `src/main/resources/application.properties` (`spring.datasource.url`) and these environment variables: `DB_USERNAME`, `DB_PASSWORD` (MariaDB) and `SW_USER`, `SW_PASSWORD` (SW sapien account). The app runs on port 5050 and Hibernate creates or updates the tables on startup.
 
 ```bash
 ./mvnw spring-boot:run

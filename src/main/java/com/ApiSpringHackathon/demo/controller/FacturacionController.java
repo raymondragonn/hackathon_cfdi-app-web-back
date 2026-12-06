@@ -35,7 +35,7 @@ public class FacturacionController {
 
             System.out.println("Json as text: "+dataFInal);
 
-            SWStampService sdk = new SWStampService("eduardoavilat2002@gmail.com", "wmxUyUq9#DaN", "https://services.test.sw.com.mx");
+            SWStampService sdk = new SWStampService(System.getenv("SW_USER"), System.getenv("SW_PASSWORD"), "https://services.test.sw.com.mx");
 
             SuccessV4Response response = null;
             response = (SuccessV4Response) sdk.Stamp(dataFInal, "v4");
